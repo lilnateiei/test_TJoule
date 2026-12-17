@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ข้อที่ 4: แปลงหน่วยความยาว (Length Converter)</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        input, button, select, textarea { margin: 5px 0; padding: 6px; }
+    </style>
+</head>
+<body>
+    <h2>แปลงหน่วยความยาว</h2>
+    <input type="number" id="cm4" placeholder="ความยาว (เซนติเมตร)" oninput="conv4">
+    <p id="res4"></p>
+
+    <script>
+        function conv4() {
+            let cm = Number(document.getElementById('cm4').value);
+            let m = cm / 100;
+            let inch = cm / 2.54;
+            document.getElementById("res4").innerText = m + " เมตร | " + inch.toFixed(2) + " นิ้ว";
+        }
+    </script>
+</body>
+</html>
